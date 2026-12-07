@@ -1,0 +1,60 @@
+/**
+CSS: selectores
+07/12/2026
+
+1. Selectores: Se utilizan para "encontrar" o seleccionar los elementos HTML a los que se desea aplicar estilo
+
+Se dividen en cinco categorías:
+- Simples: Seleccionan elementos con base a nombre, ID o clase
+- Combinatorios: Selecciona en función a una relación especifica entre ellos
+- Pseudoclase: Seleccionan en función de un estado determinado
+- Pseudoelementos: Sellecionan y dan estilo a una parte de un elemento
+- De atributos: Seleccionan en función de un atributo o valor de atributo
+
+*/
+/*Simples:
+- El element selector selecciona en base a el nombre del elemento
+*/
+
+/* Todos los elementos <p> de la pagina estaran centrados y seran rojos*/
+p{
+    text-align: center;
+    color: red;
+}
+
+/*
+Selector ID: utiliza el atributo ID para seleccionar un elemento
+Como el ID para un elemento es unico, solo se aplicara a ese elemento especifico
+Se escribe # seguido con el ID del elemento
+*/
+
+#para1 {
+    text-align: center;
+    color: rebeccapurple;
+}
+
+/*
+Selector de Clase: seleccioina elementos con un atributo de clase especifico
+Se escribe un punto (.) seguido del nombre de la clase
+*/
+
+/* Todos los elementos HTML con la clase "center" seran rosita y estaran 
+alineados al centro*/
+.center {
+    text-align: center;
+    color: rosybrown;
+}
+
+/*Tambien puedes especificar que solo determinado elementos HTML
+se vean afectados por una clase*/
+
+/*Solo los elementos <p> con la clase "center" seran azules y estaran alineados
+al centro*/
+p.center {
+    text-align: center;
+    color: blue;
+}
+
+/* Tambien los elementos HTML pueden hacer referencia a mas de una clase*/
+
+

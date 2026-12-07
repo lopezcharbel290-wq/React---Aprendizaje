@@ -1,0 +1,56 @@
+<!---- Header: Es un container para contenido introductorio
+Si se usa al principio de la pagina, se toma como el header global 
+Tiende a tener el nombre de la compañia, logo, etc 
+Este nunca puede estar debajo de <footer>, <address>, etc
+--->
+
+<!---
+Ejemplo: Usar <header> para el header de un articulo
+
+<article>
+    <header>
+        <h1> Mi primer Header</h1>
+        <p> Esto es un parrafo </p>
+    </header>
+
+
+</article>
+-->
+
+<!-- El tag main especifica el contenido principal de un documento
+Especifica el contenido principal de un documento o del <body>
+El contenido que se situe dentro del main, debe ser único y no se debe repetir después (links de navegación, logos, forms de búsqueda, información de derechos de autor). 
+
+*También, no puedo haber mas de un elemento main en un documento
+*A su vez, <main> no puede ser un descendiente de un <article>, <footer>, <header>, <nav> 
+-->
+
+<html>
+<head>
+ <style>
+main {
+    margin: 0;
+    padding: 5px;
+    backgroung-color: lightgray;
+
+}   
+
+main > h1, p, .browser {
+    marging: 10px;
+    padding: 5px;
+}
+
+.browser{
+    background: white;
+}
+
+.browser > h2, p{
+    marging: 4px;
+    front-size: 90%;
+}
+
+
+ </style>   
+</head>
+
+</html>
