@@ -1,0 +1,72 @@
+/*
+Modelo de caja
+08/12/2026
+*Fuente: https://www.w3schools.com/css/css_boxmodel.asp
+Forma en que el navegador representa cada elemento HTML como
+una caja rectangular para calcular su tamaño, espaciado y posición
+en la pagina
+
+Capas de una caja:
+- Contenido: contendio del cuadro, donde aparece texto e imagenes
+- Relleno: Es una area alrededor que crea un relleno trasnparente
+- Borde: Borde que rodea los dos anteriores
+- Margen: Elimina areas fuera del borde, es transparente
+
+En CSS existen varios tipos de caja, pero en general se ajustan a dos categorias:
+cajas de bloque y cajas en linea
+Cada tipo de caja se comporta diferent en cuanto al flujo
+de la pagina y la relación con otras cajas de la pagina
+
+*Las cajas tienen un a visualización interna y una externa
+
+
+En general, es una caja que envuelve cada elemento HTML 
+Este modelo permite añadira un borde alrededor de los elementos, 
+para asi definir el espacio entre ellos
+
+*Notas:
+- Cada elemento HTML ya es una caja, 
+- Un parrafo con <p> se mete en automatico en una caja insvisible, 
+*/
+
+/* Demostración*/
+
+div{
+    width: 300px;
+    border: 15px solid green;
+    padding: 50px;
+    margin: 20px;
+}
+
+/*Ancho y alto de un elemento
+
+Para el ancho y el alto de un elemento con CSS,
+solo se definen el ancho y el atro del area de contendio
+Para el ancho y el alto TOTAL se tiene que tomar en cuenta
+el relleno y los bordes
+
+*/
+
+/*Ejemplo*/
+div {
+    width: 320px;
+    height: 50px;
+    padding: 10px;
+    border: 5px solid gray;
+    margin: 0;
+}
+
+/*Calculos
+320px (ancho del area del contenido) 
++ 20px (relleno izquiero  + relleno derecho)
++ 10px (borde izquierdo + borde derecho)
+= 350px (ancho total)
+
+50px(alto del area de contenido)
++20px (relleno superior + relleno inferior)
++ 10px (borde superior + borde inferior)
+= 80px (alto total)
+
+*Nota: El margen tambien afecta el espacio total, pero la altura
+y el ancho terminan en el borde 
+*/
