@@ -1,0 +1,80 @@
+/*
+Diseño web adapatable (Diseño responsivo)
+09/12/2026
+Fuente:https://www.google.com/search?q=unidades+relativas+del+dise%C3%B1o+web+adaptable&oq=unidades+relativas+del+dise%C3%B1o+web+adaptable&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABjvBTIHCAIQABjvBTIKCAMQABiABBiiBDIHCAQQABjvBdIBCDc0MTZqMGo3qAIAsAIA&sourceid=chrome&source=chrome.ob&ie=UTF-8&mstk=AUtExfDyxcqLAda5mJHjIJoXWarW_gnZoz_XFO-kTaWhLx8RSd-lWQH7XYjCt6Lhru3gqg3TYVm_8LP9LXBkr40gb4pISsK2z23QuoubJtVQMtrxxHU3dlgeIyheriZI4akt9fLglbWwNRBZuSZr-79ThtbFxuUVRiaYcjDlK9oP0_0PROGgCl3XrqTGLlAZczLb50yXKckMc5WBq748BYk3C-vBW2e1WkJVCmzHuns5mkru8HQqr1GPGktakB9N5aA-guyX6fOv5mRyhWS3pdrg30K5KBQNcFRLhh0ayKTQBP68kEIKotqaNTPa8ZSk00D2Zv3hGQsDiTzelmvCzESnEuqHGQhAoIDWEDgd66Z_ME7sGw9QTj08NWb6fZWjsx7wKqcHqjWS24oc0EtsnI4_IHRT9xPO7By6mQ&csuir=1&udm=50&aioh=3&aep=154&mtid=dJkZa-TqFKfekPIP2uOymAM#aof=1
+
+Enfoque de diseño que se usa para que las paginas web se vean bien en todos los tamaños
+y resoluciones de pantalla, garantizando buena usabilidad
+Es diseñarla para que sea multidispositivo
+
+Dentro de este sistema, existe las uniades relativas
+Estas se ajustan en función al elemento padre, la fuente base o el tamaño de la ventana
+Estas permiten interfaces fluidas y accesibles
+
+Unidades relativas en CSS:
+- Porcentaje (%): Es con respecto al tamaño del elemento padre
+Usado para cuadriculas fluidas e imagenes que no se desbordan
+- em: Depende del tamaño de fuente del elemento actual o del cotenedor
+heredado. Usado para espaciados o componentes que escalan junto con su propio texto
+- rem: Se basa en el tamaño de fuente del elemenot raiz, usado para respetar
+las preferencias de zoom o tamaño de texto del usuario
+- vw y vh: Representan el 1% del ancho (viewport width) y el 1% 
+de la altura (viewport height) de la ventana visible del navegador
+Usado para escalar encabezados o bloques segun la pantalla
+-clamp(): Define un minimo, in valor fluid (como vw) y un maximo
+para que los textos o espacios crezcan o se reduzcan sin volverse ilegibles 
+*/
+
+/*
+Contenedor adaptable con % y max-width
+*/
+
+.contenedor {
+    width: 90%; /*Ocupa el 90% del ancho disponible en moviles*/
+    max-width: 75rem; /*Nunca supera 1200px (75 * 16px) en monitores grandes*/
+    margin-inline: auto; /*Centra el bloque horizontalmente*/
+
+}
+
+/*Tipografia fluida con rem y clamp()*/
+html{
+    font-size: 100%; /*Equivale a 16px por defecto del navegador*/
+}
+
+h1{
+    font-size: clamp(2rem, 4vw + 1rem, 3.5rem);
+    line-height: 1.1;
+}
+
+p{
+    font-size: clamp(1rem, 0.5vw + 0,9rem, 1.125rem);
+}
+
+/*Botones proporcionales con em y rem*/
+.boton{
+    font-size: 1rem;
+    padding: 0.75em 1.5em;
+    border-radius: 0,5em;
+}
+.bonton--grande{
+    font-size: 1.25rem;
+}
+
+/*Tarjeta de producto combinando las unidades*/
+
+.tarjeta{
+    width: 100%;
+    padding: clamp(1rem, 3vw, 2rem);
+    border-radius: 0.75rem;
+}
+
+.tarjeta_imagen{
+    width: 100%;
+    height: auto;
+    margin-bottom: 1rem;
+}
+
+.tarjeta_etiqueta{
+    font-size: 0.875rem;
+    padding: 0.25em 0.75em;
+}
