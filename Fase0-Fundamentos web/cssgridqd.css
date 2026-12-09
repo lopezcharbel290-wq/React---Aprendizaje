@@ -1,0 +1,40 @@
+/*
+CSS Grid Layout - Modulo de diseño de cuadricula CSS
+09/12/2026
+
+Un tipo de diseño que se basa en cuadriculas, con filas y columnas
+Permite crear facilmente diseños web complejos
+Este facilita el diseño de una estrucuta adaptable, sin tener que 
+posicionar elementos
+
+Componentes:
+- Contenedor de cuadricula: El elemento padre (contenedor), donde se configura la propiedad
+display, esta se condigura con grid o inline-grid
+- Uno o más elementos: Los elementos secumdarios del contenedor 
+
+*/
+
+/*Ejemplo*/
+
+.container {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: bisque;
+    padding: 10px;
+}
+
+.container div{
+    background-color: aquamarine;
+    border: 1px salmon;
+    padding: 10px;
+    font-size: 30px;
+    text-align: center;
+}
+
+/*
+Este tipo de estrucutra cuenta con varias propiedades a definir para el diseño
+Como:
+- grid-area
+-grid-row
+
+*/
